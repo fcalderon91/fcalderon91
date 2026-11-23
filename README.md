@@ -15,7 +15,6 @@
 
 <!--START_SECTION:activity-->
 1. 📝 Committed to main in a private repository
-2. Created a private repository
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech Stack
