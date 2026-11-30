@@ -14,7 +14,8 @@
 ## :zap:Recent Activity
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in a private repository
+1. ⭐ Starred [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+2. 📝 Committed to main in a private repository
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech Stack
