@@ -2,9 +2,17 @@
 
 ## 🧑‍💼 About me
 
+🚀 **Data Engineer | Salesforce Analytics Leader**
+
+☁️ **10x Salesforce Certified** | 🤖 **Agentblazer Legend ’26**
+
+⭐ **All Star Ranger on Trailhead** | 💻 **GitHub Certified** | 📊 **Tableau Certified**
+
 🎓 **MSc in Marketing & Statistics**
 
 ⚙️ **Industrial Engineer**
+
+💡 *Turning Data into Insights. Insights into Impact.*
 
 💻 I enjoy working with data, technology and analytics to solve business problems.<br>
 ✏️ I enjoy turning ideas, analysis and experience into clear and practical solutions.<br>
